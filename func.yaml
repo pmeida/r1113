@@ -1,0 +1,9 @@
+# $schema: https://raw.githubusercontent.com/knative/func/main/schema/func_yaml-schema.json
+# yaml-language-server: $schema=https://raw.githubusercontent.com/knative/func/main/schema/func_yaml-schema.json
+specVersion: 0.40.0
+name: r1113
+runtime: go
+registry: image-registry.openshift-image-registry.svc:5000/r111
+namespace: r111
+deployer: knative
+created: 2026-12-07T12:05:06.485695346Z
